@@ -1,5 +1,7 @@
 # Royal Wow Meal & Bar
 
+> Case study: [websuprime.com/work/royal-wow-meal-bar](https://websuprime.com/work/royal-wow-meal-bar) · Live demo: [royalwow.websuprime.com](https://royalwow.websuprime.com)
+
 A premium, full-stack web application for a combined Restaurant and Bar business. This project features a sophisticated landing page, separate menus for the restaurant and bar, booking systems, and a comprehensive admin management dashboard.
 
 ## 🚀 Features
